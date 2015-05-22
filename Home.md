@@ -13,7 +13,7 @@ Welcome to the data-datadriven_api wiki!
     python setup.py install --prefix=$TOOLSPATH
     ajcodegen-compile.py
     
-### Install:
+### Sources Install:
     from your working dir:
     
     git clone git@github.com:AgoraV2/data-datadriven_api.git data/datadriven_api
