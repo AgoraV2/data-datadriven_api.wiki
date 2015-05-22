@@ -10,6 +10,7 @@ Welcome to the data-datadriven_api wiki!
     git clone git@github.com:AgoraV2/devtools-codegen.git devtools/codegen
     cd devtools/codegen
     python setup.py install --prefix=$TOOLSPATH
+    ajcodegen-compile.py
     
 ### Install:
     from your working dir:
