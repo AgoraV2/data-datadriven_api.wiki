@@ -9,6 +9,7 @@ Welcome to the data-datadriven_api wiki!
     export PATH=$PATH:$TOOLSPATH/bin
     git clone git@github.com:AgoraV2/devtools-codegen.git devtools/codegen
     cd devtools/codegen
+    git checkout origin/Agora -b Agora
     python setup.py install --prefix=$TOOLSPATH
     ajcodegen-compile.py
     
