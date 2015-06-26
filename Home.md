@@ -21,7 +21,6 @@ Welcome to the data-datadriven_api wiki!
     git clone https://github.com/AgoraV2/core-alljoyn.git core/alljoyn
     cd data/datadriven_api; git checkout origin/Agora -b Agora; cd -
     cd core/alljoyn; git checkout origin/Agora -b Agora; cd -
-    cd -
     
 ### Build:
     #from your working dir:
