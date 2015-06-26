@@ -7,7 +7,7 @@ Welcome to the data-datadriven_api wiki!
     export TOOLSPATH=`pwd`/tools
     export PYTHONPATH=$TOOLSPATH/lib/python2.7/site-packages
     export PATH=$PATH:$TOOLSPATH/bin
-    git clone git@github.com:AgoraV2/devtools-codegen.git devtools/codegen
+    git clone https://github.com/AgoraV2/devtools-codegen.git devtools/codegen
     cd devtools/codegen
     git checkout origin/Agora -b Agora
     python setup.py install --prefix=$TOOLSPATH
@@ -16,8 +16,8 @@ Welcome to the data-datadriven_api wiki!
 ### Sources Install:
     from your working dir:
     
-    git clone git@github.com:AgoraV2/data-datadriven_api.git data/datadriven_api
-    git clone git@github.com:AgoraV2/core-alljoyn.git core/alljoyn
+    git clone https://github.com/AgoraV2/data-datadriven_api.git
+    git clone https://github.com/AgoraV2/core-alljoyn.git core/alljoyn
     cd data/datadriven_api; git checkout origin/Agora -b Agora; cd -
     cd core/alljoyn; git checkout origin/Agora -b Agora; cd -
     cd data/datadriven_api
