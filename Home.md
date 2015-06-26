@@ -17,7 +17,7 @@ Welcome to the data-datadriven_api wiki!
 ### Sources Install:
     #from your working dir:
     
-    git clone https://github.com/AgoraV2/data-datadriven_api.git
+    git clone https://github.com/AgoraV2/data-datadriven_api data/datadriven_api
     git clone https://github.com/AgoraV2/core-alljoyn.git core/alljoyn
     cd data/datadriven_api; git checkout origin/Agora -b Agora; cd -
     cd core/alljoyn; git checkout origin/Agora -b Agora; cd -
